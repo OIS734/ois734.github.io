@@ -5,5 +5,6 @@ Personal GitHub Pages site — app privacy policies and landing pages
 
 | App | URL |
 |-----|-----|
-| Tripper | [/privacy/tripper.html](https://ois734.github.io/privacy/tripper.html) |
-| Trippo  | [/privacy/trippo.html](https://ois734.github.io/privacy/trippo.html) |
+| Trippo | [/Trippo/privacy-policy.html](https://ois734.github.io/Trippo/privacy-policy.html) |
+
+> The app links to this URL directly (see `Legal.swift`). The old `/privacy/trippo.html` now redirects here. Tripper was discontinued, so its policy has been removed.
