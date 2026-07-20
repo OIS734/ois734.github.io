@@ -1,0 +1,13 @@
+{
+  "updated": "2026-07-19",
+  "prices": {
+    "NSW": {"ulp": 1.69, "diesel": 2.06},
+    "VIC": {"ulp": 1.70, "diesel": 2.10},
+    "QLD": {"ulp": 1.73, "diesel": 2.06},
+    "SA":  {"ulp": 1.66, "diesel": 2.09},
+    "WA":  {"ulp": 1.73, "diesel": 2.09},
+    "TAS": {"ulp": 1.77, "diesel": 1.97},
+    "NT":  {"ulp": 2.32, "diesel": 2.59},
+    "ACT": {"ulp": 1.76, "diesel": 1.99}
+  }
+}
