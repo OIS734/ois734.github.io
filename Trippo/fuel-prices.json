@@ -1,8 +1,8 @@
 {
-  "updated": "2026-08-15T00:00:00Z",
+  "updated": "2026-08-22T00:00:00Z",
   "prices": {
-    "NSW": {"ulp": 2.09, "diesel": 2.46},
-    "QLD": {"ulp": 2.10, "diesel": 2.48},
+    "NSW": {"ulp": 1.96, "diesel": 2.44},
+    "QLD": {"ulp": 1.97, "diesel": 2.39},
     "VIC": {"ulp": 2.03, "diesel": 2.50},
     "WA": {"ulp": 1.98, "diesel": 2.30},
     "SA": {"ulp": 2.05, "diesel": 2.42},
