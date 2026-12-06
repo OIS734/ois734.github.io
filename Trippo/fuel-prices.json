@@ -1,13 +1,39 @@
 {
-  "updated": "2026-08-22T00:00:00Z",
+  "updated": "2026-12-06T00:00:00Z",
+  "week_ending": "2026-11-29",
+  "source": "Australian Institute of Petroleum weekly retail State Averages (ULP, diesel); ACT = Canberra. Indicative only.",
   "prices": {
-    "NSW": {"ulp": 1.96, "diesel": 2.44},
-    "QLD": {"ulp": 1.97, "diesel": 2.39},
-    "VIC": {"ulp": 2.03, "diesel": 2.50},
-    "WA": {"ulp": 1.98, "diesel": 2.30},
-    "SA": {"ulp": 2.05, "diesel": 2.42},
-    "TAS": {"ulp": 2.13, "diesel": 2.35},
-    "NT": {"ulp": 2.45, "diesel": 2.62},
-    "ACT": {"ulp": 2.09, "diesel": 2.44}
+    "NSW": {
+      "ulp": 2.056,
+      "diesel": 2.58
+    },
+    "ACT": {
+      "ulp": 2.197,
+      "diesel": 2.708
+    },
+    "QLD": {
+      "ulp": 2.07,
+      "diesel": 2.59
+    },
+    "VIC": {
+      "ulp": 1.98,
+      "diesel": 2.54
+    },
+    "WA": {
+      "ulp": 1.975,
+      "diesel": 2.506
+    },
+    "SA": {
+      "ulp": 1.962,
+      "diesel": 2.607
+    },
+    "TAS": {
+      "ulp": 2.079,
+      "diesel": 2.549
+    },
+    "NT": {
+      "ulp": 2.44,
+      "diesel": 2.85
+    }
   }
 }
