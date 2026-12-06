@@ -1,0 +1,27 @@
+# Checks a fuel-prices.json pushed to any branch other than main; if it passes, puts it on main.
+name: Publish fuel prices
+on:
+  push:
+    branches-ignore: [main]
+    paths: ["Trippo/fuel-prices.json"]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - name: Get candidate and check it
+        run: |
+          git show "origin/${GITHUB_REF_NAME}:Trippo/fuel-prices.json" > /tmp/candidate.json
+          python3 .github/scripts/validate_prices.py /tmp/candidate.json Trippo/fuel-prices.json
+      - name: Put it on main and remove the branch
+        run: |
+          cp /tmp/candidate.json Trippo/fuel-prices.json
+          git config user.name "fuel-prices-bot"
+          git config user.email "fuel-prices-bot@users.noreply.github.com"
+          git add Trippo/fuel-prices.json
+          git diff --cached --quiet || git commit -m "Weekly fuel prices (checked)"
+          git push origin main
+          git push origin --delete "${GITHUB_REF_NAME}"
